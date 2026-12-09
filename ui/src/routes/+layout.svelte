@@ -433,9 +433,9 @@
         {/each}
       </div>
       <div class="picker-actions">
-        <button class="btn btn-secondary" onclick={closeVehiclePicker}
-          >{t("common.cancel")}</button
-        >
+        <button class="btn btn-secondary" onclick={closeVehiclePicker}>
+          {t("common.cancel")}
+        </button>
       </div>
     </div>
   </dialog>

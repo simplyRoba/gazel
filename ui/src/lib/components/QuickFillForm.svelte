@@ -307,11 +307,11 @@
 
 <form id="quick-fill-form" onsubmit={handleSubmit}>
   <div class="form-group">
-    <label class="form-label" for="q-odometer"
-      >{odoMode === "trip"
+    <label class="form-label" for="q-odometer">
+      {odoMode === "trip"
         ? t("fillup.form.tripDistance")
-        : t("fillup.form.odometer")} ({distanceUnit}) *</label
-    >
+        : t("fillup.form.odometer")} ({distanceUnit}) *
+    </label>
     <div class="input-wrap" class:input-error={!!odometerError}>
       <input
         id="q-odometer"
@@ -346,9 +346,9 @@
 
   <div class="money-row">
     <div class="form-group">
-      <label class="form-label" for="q-fuel"
-        >{t("fillup.form.fuelAmount")} ({volumeUnit}) *</label
-      >
+      <label class="form-label" for="q-fuel">
+        {t("fillup.form.fuelAmount")} ({volumeUnit}) *
+      </label>
       <div class="input-wrap" class:input-error={!!fuelAmountError}>
         <input
           id="q-fuel"
@@ -364,14 +364,15 @@
           disabled={saving}
         />
       </div>
-      {#if fuelAmountError}<span class="field-error">{fuelAmountError}</span
-        >{/if}
+      {#if fuelAmountError}<span class="field-error">
+          {fuelAmountError}
+        </span>{/if}
     </div>
 
     <div class="form-group">
-      <label class="form-label" for="q-price"
-        >{t("fillup.quick.pricePerUnit", { unit: volumeUnit })} ({currencySymbol})</label
-      >
+      <label class="form-label" for="q-price">
+        {t("fillup.quick.pricePerUnit", { unit: volumeUnit })} ({currencySymbol})
+      </label>
       <div class="input-wrap">
         <input
           id="q-price"
@@ -390,9 +391,9 @@
     </div>
 
     <div class="form-group">
-      <label class="form-label" for="q-total"
-        >{t("fillup.quick.total")} ({currencySymbol}) *</label
-      >
+      <label class="form-label" for="q-total">
+        {t("fillup.quick.total")} ({currencySymbol}) *
+      </label>
       <div class="input-wrap" class:input-error={!!totalError}>
         <input
           id="q-total"
@@ -449,9 +450,9 @@
       </div>
 
       <div class="form-group">
-        <label class="form-label" for="q-station"
-          >{t("fillup.form.station")}</label
-        >
+        <label class="form-label" for="q-station">
+          {t("fillup.form.station")}
+        </label>
         <div class="input-wrap">
           <input
             id="q-station"

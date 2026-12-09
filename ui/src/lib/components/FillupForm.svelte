@@ -292,11 +292,11 @@
   </div>
 
   <div class="form-group">
-    <label class="form-label" for="f-odometer"
-      >{odoMode === "trip"
+    <label class="form-label" for="f-odometer">
+      {odoMode === "trip"
         ? t("fillup.form.tripDistance")
-        : t("fillup.form.odometer")} ({distanceUnit}) *</label
-    >
+        : t("fillup.form.odometer")} ({distanceUnit}) *
+    </label>
     <div class="input-wrap" class:input-error={!!odometerError}>
       <input
         id="f-odometer"
@@ -331,9 +331,9 @@
 
   <div class="form-row">
     <div class="form-group">
-      <label class="form-label" for="f-fuel"
-        >{t("fillup.form.fuelAmount")} ({volumeUnit}) *</label
-      >
+      <label class="form-label" for="f-fuel">
+        {t("fillup.form.fuelAmount")} ({volumeUnit}) *
+      </label>
       <div class="input-wrap" class:input-error={!!fuelAmountError}>
         <input
           id="f-fuel"
@@ -349,13 +349,14 @@
           disabled={saving}
         />
       </div>
-      {#if fuelAmountError}<span class="field-error">{fuelAmountError}</span
-        >{/if}
+      {#if fuelAmountError}<span class="field-error">
+          {fuelAmountError}
+        </span>{/if}
     </div>
     <div class="form-group">
-      <label class="form-label" for="f-cost"
-        >{t("fillup.form.cost")} ({currencySymbol}) *</label
-      >
+      <label class="form-label" for="f-cost">
+        {t("fillup.form.cost")} ({currencySymbol}) *
+      </label>
       <div class="input-wrap" class:input-error={!!costError}>
         <input
           id="f-cost"
