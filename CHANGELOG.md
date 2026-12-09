@@ -1,5 +1,25 @@
 # Changelog
 
+## [1.6.1](https://github.com/simplyRoba/gazel/compare/v1.6.0...v1.6.1) (2026-12-09)
+
+
+### Dependencies
+
+* bump @testing-library/user-event from 14.6.10 to 14.6.14 in /ui ([d319086](https://github.com/simplyRoba/gazel/commit/d319086fd1a1efeb6ab4655974190c836c996dd3))
+* bump cookie from 0.18.2 to 0.18.3 ([42d900d](https://github.com/simplyRoba/gazel/commit/42d900dd04343d43866c9a04d12bd54321196529))
+* bump cross-spawn from 7.0.6 to 7.1.2 in /ui ([6121c5d](https://github.com/simplyRoba/gazel/commit/6121c5d4860ad77e39b733a72e20c2c0299f38c4))
+* bump eslint-config-prettier ([df53cf3](https://github.com/simplyRoba/gazel/commit/df53cf39f35ecf3948fbb38cbcbd1830329886f0))
+* bump globals from 17.14.0 to 17.15.0 in /ui ([08d9255](https://github.com/simplyRoba/gazel/commit/08d9255fb845511efa49b1c3e879ec2ec10512b6))
+* bump jsdom from 30.1.3 to 31.0.1 in /ui ([fd0b9f7](https://github.com/simplyRoba/gazel/commit/fd0b9f796f7b727010d3faf6635b56e51299169a))
+* bump minimatch, eslint and typescript-eslint in /ui ([dc81434](https://github.com/simplyRoba/gazel/commit/dc814347112385c7be89524f7c224812650a0976))
+* bump sqlx from 0.9.0 to 0.9.1 ([28ee82b](https://github.com/simplyRoba/gazel/commit/28ee82b01b8d0af8fc664c2d82374725d38dd76b))
+* bump the prettier group across 1 directory with 2 updates ([93cf256](https://github.com/simplyRoba/gazel/commit/93cf256cb7d794c499be127f8da53f30c483a485))
+* bump the svelte group across 1 directory with 5 updates ([64a7fb0](https://github.com/simplyRoba/gazel/commit/64a7fb0ba50b9c4e737dd4fd9d95c97ccc32e79e))
+* bump url from 2.5.8 to 2.5.9 ([4b2a546](https://github.com/simplyRoba/gazel/commit/4b2a54620e8c69b65c72efff57b9ef6673cc281c))
+* bump uuid from 1.29.2 to 1.29.3 ([3b5d9da](https://github.com/simplyRoba/gazel/commit/3b5d9da918a9e8dec277b646f2ae153c6a18de8d))
+* bump vite from 8.3.4 to 8.4.1 in /ui ([dcf7ab4](https://github.com/simplyRoba/gazel/commit/dcf7ab4972e966e87032a64b2600edad62336949))
+* bump vitest from 5.1.0 to 5.1.2 in /ui ([ac9c519](https://github.com/simplyRoba/gazel/commit/ac9c5196f99a6c47e5136fe71855a5f9de5a8e2a))
+
 ## [1.6.0](https://github.com/simplyRoba/gazel/compare/v1.5.2...v1.6.0) (2026-11-17)
 
 
