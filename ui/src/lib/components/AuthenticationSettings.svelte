@@ -14,9 +14,9 @@
     <div class="setting-row">
       <div class="data-row-info">
         <span class="setting-label">{t("settings.authentication")}</span>
-        <span class="data-description"
-          >{t("settings.authentication.description")}</span
-        >
+        <span class="data-description">
+          {t("settings.authentication.description")}
+        </span>
       </div>
       <form method="POST" action="/auth/logout">
         <button class="btn btn-secondary" type="submit">

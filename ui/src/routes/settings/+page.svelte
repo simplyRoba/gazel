@@ -571,9 +571,9 @@
       <div class="setting-row">
         <div class="data-row-info">
           <span class="setting-label">{t("settings.export")}</span>
-          <span class="data-description"
-            >{t("settings.export.description")}</span
-          >
+          <span class="data-description">
+            {t("settings.export.description")}
+          </span>
         </div>
         <button
           class="btn btn-secondary"
@@ -590,9 +590,9 @@
       <div class="setting-row data-import-row">
         <div class="data-row-info">
           <span class="setting-label">{t("settings.import")}</span>
-          <span class="data-description"
-            >{t("settings.import.description")}</span
-          >
+          <span class="data-description">
+            {t("settings.import.description")}
+          </span>
         </div>
 
         {#if !importPreview && !importError}

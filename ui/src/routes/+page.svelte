@@ -334,9 +334,9 @@
         description={t("dashboard.empty.description")}
       >
         {#snippet action()}
-          <a href={resolve("settings/vehicles/new")} class="btn btn-primary"
-            >{t("dashboard.empty.action")}</a
-          >
+          <a href={resolve("settings/vehicles/new")} class="btn btn-primary">
+            {t("dashboard.empty.action")}
+          </a>
         {/snippet}
       </EmptyState>
     </div>
@@ -390,9 +390,9 @@
               &mdash;
             {/if}
           </span>
-          <span class="summary-label"
-            >{t("dashboard.summary.avgEfficiency")}</span
-          >
+          <span class="summary-label">
+            {t("dashboard.summary.avgEfficiency")}
+          </span>
           {#if fleetEfficiencySparkline.length >= 2}
             <div class="sparkline-bg">
               <Sparkline data={fleetEfficiencySparkline} />
@@ -411,11 +411,11 @@
               &mdash;
             {/if}
           </span>
-          <span class="summary-label"
-            >{t("dashboard.summary.costPer", {
+          <span class="summary-label">
+            {t("dashboard.summary.costPer", {
               unit: units.distance_unit,
-            })}</span
-          >
+            })}
+          </span>
           {#if costPerDistanceSparkline.length >= 2}
             <div class="sparkline-bg">
               <Sparkline data={costPerDistanceSparkline} />
@@ -450,9 +450,9 @@
         <div class="vehicle-stats-row" data-testid="vehicle-stats">
           <div class="vehicle-stat">
             <span class="vehicle-stat-value">{activeStats.fill_up_count}</span>
-            <span class="vehicle-stat-label"
-              >{t("dashboard.summary.fillups")}</span
-            >
+            <span class="vehicle-stat-label">
+              {t("dashboard.summary.fillups")}
+            </span>
           </div>
           <div class="vehicle-stat">
             <span class="vehicle-stat-value mono">
@@ -462,9 +462,9 @@
                 settings.locale,
               )}
             </span>
-            <span class="vehicle-stat-label"
-              >{t("dashboard.summary.totalSpent")}</span
-            >
+            <span class="vehicle-stat-label">
+              {t("dashboard.summary.totalSpent")}
+            </span>
           </div>
           <div class="vehicle-stat">
             <span class="vehicle-stat-value mono">
@@ -479,9 +479,9 @@
                 &mdash;
               {/if}
             </span>
-            <span class="vehicle-stat-label"
-              >{t("dashboard.summary.avgEfficiency")}</span
-            >
+            <span class="vehicle-stat-label">
+              {t("dashboard.summary.avgEfficiency")}
+            </span>
           </div>
           <div class="vehicle-stat">
             <span class="vehicle-stat-value mono">
@@ -495,11 +495,11 @@
                 &mdash;
               {/if}
             </span>
-            <span class="vehicle-stat-label"
-              >{t("dashboard.summary.costPer", {
+            <span class="vehicle-stat-label">
+              {t("dashboard.summary.costPer", {
                 unit: units.distance_unit,
-              })}</span
-            >
+              })}
+            </span>
           </div>
         </div>
       {/if}
@@ -621,9 +621,9 @@
             description={t("dashboard.fillups.empty.description")}
           >
             {#snippet action()}
-              <button class="btn btn-primary" onclick={openCreateModal}
-                >{t("dashboard.fillups.empty.action")}</button
-              >
+              <button class="btn btn-primary" onclick={openCreateModal}>
+                {t("dashboard.fillups.empty.action")}
+              </button>
             {/snippet}
           </EmptyState>
         {:else}
@@ -644,43 +644,43 @@
                 <div class="fillup-header">
                   <span class="fillup-date">{formatDate(fillup.date)}</span>
                   <span class="fillup-odo">
-                    <span class="fillup-diff mono"
-                      >{#if odoDiff !== null}+{formatDistance(
+                    <span class="fillup-diff mono">
+                      {#if odoDiff !== null}+{formatDistance(
                           odoDiff,
                           settings.distance_unit,
                           settings.locale,
-                        )}{:else}&mdash;{/if}</span
-                    >
-                    <span class="fillup-abs mono"
-                      >{fillup.odometer.toLocaleString(settings.locale)}</span
-                    >
+                        )}{:else}&mdash;{/if}
+                    </span>
+                    <span class="fillup-abs mono">
+                      {fillup.odometer.toLocaleString(settings.locale)}
+                    </span>
                   </span>
                 </div>
                 <div class="fillup-details">
-                  <span class="fillup-fuel mono"
-                    >{formatVolume(
+                  <span class="fillup-fuel mono">
+                    {formatVolume(
                       fillup.fuel_amount,
                       settings.volume_unit,
                       settings.locale,
-                    )}</span
-                  >
-                  <span class="fillup-cost mono"
-                    >{formatCurrency(
+                    )}
+                  </span>
+                  <span class="fillup-cost mono">
+                    {formatCurrency(
                       fillup.cost,
                       settings.currency,
                       settings.locale,
-                    )}</span
-                  >
+                    )}
+                  </span>
                   {#if fuelPrice !== null}
-                    <span class="fillup-price mono"
-                      >{formatCurrency(
+                    <span class="fillup-price mono">
+                      {formatCurrency(
                         fuelPrice,
                         settings.currency,
                         settings.locale,
                       )}/{settings.volume_unit === "l"
                         ? "L"
-                        : settings.volume_unit}</span
-                    >
+                        : settings.volume_unit}
+                    </span>
                   {/if}
                   {#if fillup.station}
                     <span class="fillup-station">{fillup.station}</span>
@@ -688,24 +688,24 @@
                 </div>
                 <div class="fillup-badges">
                   {#if eff !== null}
-                    <span class="badge" data-testid="efficiency-badge"
-                      >{formatEfficiency(
+                    <span class="badge" data-testid="efficiency-badge">
+                      {formatEfficiency(
                         eff,
                         efficiency!.distance_unit,
                         efficiency!.volume_unit,
                         settings.locale,
-                      )}</span
-                    >
+                      )}
+                    </span>
                   {/if}
                   {#if fillup.is_full_tank}
-                    <span class="badge badge-success"
-                      >{t("dashboard.fillups.fullTank")}</span
-                    >
+                    <span class="badge badge-success">
+                      {t("dashboard.fillups.fullTank")}
+                    </span>
                   {/if}
                   {#if fillup.is_missed}
-                    <span class="badge badge-warning"
-                      >{t("dashboard.fillups.missed")}</span
-                    >
+                    <span class="badge badge-warning">
+                      {t("dashboard.fillups.missed")}
+                    </span>
                   {/if}
                 </div>
               </button>

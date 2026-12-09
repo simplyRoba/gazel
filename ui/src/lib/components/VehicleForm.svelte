@@ -131,8 +131,9 @@
       </div>
     </div>
     <div class="form-group">
-      <label class="form-label" for="v-fuel">{t("vehicle.form.fuelType")}</label
-      >
+      <label class="form-label" for="v-fuel">
+        {t("vehicle.form.fuelType")}
+      </label>
       <div class="input-wrap">
         <select
           id="v-fuel"
