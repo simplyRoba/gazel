@@ -149,9 +149,17 @@ pub fn compute_segments(rows: &[Fillup]) -> Vec<Segment> {
     segments
 }
 
+fn ratio(numerator: f64, denominator: f64) -> Option<f64> {
+    if denominator > 0.0 {
+        Some(numerator / denominator)
+    } else {
+        None
+    }
+}
+
 fn mean(values: impl Iterator<Item = f64>) -> Option<f64> {
     let (sum, count) = values.fold((0.0, 0.0), |(sum, count), v| (sum + v, count + 1.0));
-    (count > 0.0).then(|| sum / count)
+    ratio(sum, count)
 }
 
 /// Aggregate legacy raw statistics. `segments` must be the complete output of
@@ -261,9 +269,8 @@ pub fn fleet_summary(vehicles: &[AggregatedStats]) -> FleetSummary {
         fleet.total_cost += vehicle.total_cost;
         fleet.fill_up_count = fleet.fill_up_count.saturating_add(vehicle.fill_up_count);
     }
-    fleet.cost_per_distance =
-        (fleet.total_distance > 0.0).then(|| fleet.total_cost / fleet.total_distance);
-    fleet.cost_per_volume = (fleet.total_fuel > 0.0).then(|| fleet.total_cost / fleet.total_fuel);
+    fleet.cost_per_distance = ratio(fleet.total_cost, fleet.total_distance);
+    fleet.cost_per_volume = ratio(fleet.total_cost, fleet.total_fuel);
     fleet
 }
 
