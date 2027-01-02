@@ -1,5 +1,32 @@
 # Changelog
 
+## [1.6.2](https://github.com/simplyRoba/gazel/compare/v1.6.1...v1.6.2) (2027-01-02)
+
+
+### Code Refactoring
+
+* guard stats ratios explicitly for Clippy 1.101 ([81946bb](https://github.com/simplyRoba/gazel/commit/81946bb3f05923e7677adc4a8f305fe7ea17961f))
+
+
+### Dependencies
+
+* bump @testing-library/user-event from 14.6.14 to 14.6.15 in /ui ([#264](https://github.com/simplyRoba/gazel/issues/264)) ([0e8bb33](https://github.com/simplyRoba/gazel/commit/0e8bb33e350ab2c6df1bca410883c5c2340ec6cc))
+* bump async-trait from 0.1.92 to 0.1.95 ([#275](https://github.com/simplyRoba/gazel/issues/275)) ([ad379d1](https://github.com/simplyRoba/gazel/commit/ad379d1f200ea52dd2d736715cfec3d96fbdbdcb))
+* bump chrono from 0.4.45 to 0.4.46 ([#260](https://github.com/simplyRoba/gazel/issues/260)) ([0b079a1](https://github.com/simplyRoba/gazel/commit/0b079a18d8d312287ff03e0332a427ae1b3b816d))
+* bump getrandom from 0.4.3 to 0.4.4 ([#261](https://github.com/simplyRoba/gazel/issues/261)) ([d266269](https://github.com/simplyRoba/gazel/commit/d266269919621ebc8bf235f822f2c92ebe9bb47b))
+* bump globals from 17.15.0 to 17.15.1 in /ui ([#279](https://github.com/simplyRoba/gazel/issues/279)) ([4b8e445](https://github.com/simplyRoba/gazel/commit/4b8e4455b95018c5c46352d7dabece58abaa513c))
+* bump jsdom from 31.0.1 to 31.3.0 in /ui ([#278](https://github.com/simplyRoba/gazel/issues/278)) ([2d9eafb](https://github.com/simplyRoba/gazel/commit/2d9eafb1590d0745d4add0423a4ac4350e427a2a))
+* bump minimatch from 11.0.12 to 11.0.31 in /ui ([#269](https://github.com/simplyRoba/gazel/issues/269)) ([aea65bc](https://github.com/simplyRoba/gazel/commit/aea65bc0021cad9790b92c3887003d7dbd2a29fb))
+* bump prettier from 3.10.2 to 3.10.3 in /ui in the prettier group ([#276](https://github.com/simplyRoba/gazel/issues/276)) ([c1978f2](https://github.com/simplyRoba/gazel/commit/c1978f21f9ca9f42a3f82109d911e89036640207))
+* bump the eslint group across 1 directory with 3 updates ([#267](https://github.com/simplyRoba/gazel/issues/267)) ([6c7b08f](https://github.com/simplyRoba/gazel/commit/6c7b08fdb3fdb923be9e7df7adc5f15db91bce26))
+* bump the serde group with 2 updates ([#259](https://github.com/simplyRoba/gazel/issues/259)) ([361d4fd](https://github.com/simplyRoba/gazel/commit/361d4fd501907467a27f1603fd2ffbb39f6bb6c2))
+* bump the svelte group across 1 directory with 6 updates ([#268](https://github.com/simplyRoba/gazel/issues/268)) ([2ec1af6](https://github.com/simplyRoba/gazel/commit/2ec1af68a2079e2c6be3e38adc6c82ff7c98ccab))
+* bump tokio from 1.54.1 to 1.54.2 in the tokio group ([#258](https://github.com/simplyRoba/gazel/issues/258)) ([ca82027](https://github.com/simplyRoba/gazel/commit/ca8202729450af4d3f945eb32b2a01c417d22f9a))
+* bump tokio from 1.54.2 to 1.55.1 in the tokio group across 1 directory ([#274](https://github.com/simplyRoba/gazel/issues/274)) ([3c4ee82](https://github.com/simplyRoba/gazel/commit/3c4ee828dc2e463df7c0cf099cb221057f689d05))
+* bump tracing-subscriber from 0.3.23 to 0.3.24 in the tracing group across 1 directory ([#266](https://github.com/simplyRoba/gazel/issues/266)) ([3450164](https://github.com/simplyRoba/gazel/commit/3450164b5b41991d66d60f1ec7896c35c01cee4d))
+* bump uuid from 1.29.3 to 1.30.0 ([#277](https://github.com/simplyRoba/gazel/issues/277)) ([102f4fa](https://github.com/simplyRoba/gazel/commit/102f4fa47d669e6137d360ec2f8d4546745727c6))
+* bump vite from 8.4.1 to 8.4.6 in /ui ([#271](https://github.com/simplyRoba/gazel/issues/271)) ([16849e7](https://github.com/simplyRoba/gazel/commit/16849e7f513fa1a4949563f8a42f3852191b4c6a))
+
 ## [1.6.1](https://github.com/simplyRoba/gazel/compare/v1.6.0...v1.6.1) (2026-12-09)
 
 
